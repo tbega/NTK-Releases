@@ -1,4 +1,4 @@
-![NTK](assets/logo.png)
+![NTK](assets/ntk-logo.png)
 
 [![Download NTK](https://img.shields.io/badge/Download%20NTK-Windows-29A9FF?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest/download/NTK.exe)
 
